@@ -1,14 +1,14 @@
 # Documentation Conventions
-Generated documentation is created by using a “documentation block” within the Qvc subroutine or function. A documentation block begins with “/****”  (note two asterisks) and ends with “**/”.
+Generated documentation is created by using a “documentation block” within the Qvc subroutine or function. A documentation block begins with “/***”  (note two asterisks) and ends with “**/”.
 
 A documentation block immediately follows the script SUB statement and looks like this:  
 
 `SUB Qvc.EmptyQvd( ...)  
-/****  
+/**  
 @version $Id: Qvc_EmptyQvd.qvs  
 Text description  
 @tags  
-**/`
+*/`
  
 “Text Description” is the value that will be populated in the “Description” field of the generated documentation. Description may span multiple lines. Any line in the documentation block that is not a tag will be included in the description.
 
@@ -33,15 +33,15 @@ Because Qvc ‘Functions” (QV variables with parameters) do not have a script 
 `@Function functionName  
 @EndFunction`  
 
-The @Function tag should appear after “/****” and the @EndFunction must be contained in its own “/**” block. For example:
+The @Function tag should appear after “/***” and the @EndFunction must be contained in its own “/**” block. For example:
 
-`/****  
+`/**  
 @Function Qvc.FileExists  
 Returns true if a file exists. This function may only be used in script.  
 @syntax LET vExists = $(Qvc.FileExists('dir\filename.ext'));  
 @param 1 The relative or absolute file path as string.  
-**/  
+*/  
 The function code…  
-/**  
+/*  
 @EndFunction  
-**/`  
+*/`  
