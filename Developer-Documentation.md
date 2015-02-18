@@ -9,6 +9,6 @@ The design objectives for Qvc are:
 4. Allow for continuous improvement and exploitation of new QV features.
 QVC is not meant to cover all scripting tasks and scenarios. QVC is targeted at the “middle range” of scripting tasks. 
 
-![Design Target](http://github.com/RobWunderlich/Qlikview-Components/wiki/images/design-target.png)
+![Design Target](https://raw.githubusercontent.com/wiki/RobWunderlich/Qlikview-Components/images/design-target.png)
 
 At the bottom of the complexity stack are trivial simple tasks such as file loading. These tasks would not benefit enough from QVC to justify using library routines.  To support tasks at the high end would require increasing complexity in QVC, possibly diminishing its quality and maintainability. 
