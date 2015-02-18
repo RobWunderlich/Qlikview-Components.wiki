@@ -1,5 +1,5 @@
 # QlikView Components Developer Documentation
 QVC is a collection of reusable script components for use by QlikView Developers. The primary purpose of QVC is to speed development and provide a consistent model for building QlikView projects.
 
-[Design Objectives](https://github.com/RobWunderlich/Qlikview-Components/wiki/Design-Objectives)
-[Programming Conventions](https://github.com/RobWunderlich/Qlikview-Components/wiki/Programming-Conventions)
+[Design Objectives](https://github.com/RobWunderlich/Qlikview-Components/wiki/Design-Objectives)  
+[Programming Conventions](https://github.com/RobWunderlich/Qlikview-Components/wiki/Programming-Conventions)  
