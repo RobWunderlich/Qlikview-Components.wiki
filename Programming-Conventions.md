@@ -6,8 +6,8 @@ The QVC source code is divided into components to help make it easier to underst
 ## Naming conventions
 All names (except for local variables) should use capitalized full spellings with no spaces and no abbreviations. 
 * Examples:  
-    _BaseData_  
-    _PrimaryKey_  
+`BaseData`  
+`PrimaryKey`  
 
 Acronyms may be used but only the first letter should be capitalized. 
 * Examples:  
