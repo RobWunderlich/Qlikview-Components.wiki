@@ -2,8 +2,8 @@
 In general, no subroutine or function should be created that cannot be tested with an automated test. This principle is critical to the quality and success of the project. 
 
 Test qvws must be created in the Tests directory. A test must be named as `Test_membername.qvw`. The membername does not include the “Qvc.” prefix. 
-* Example:
-    Test_GetFieldValues.qvw
+* Example:  
+  `Test_GetFieldValues.qvw`
 
 The “Test_” prefix  is required by TestDriver.qvw. Matching the member name ties the test qvw to the member name for organization and the test coverage report. The test qvw may use a non-matching name for the member name, but it must declare what the full name of the member it is testing via a call to `Qvc.Test.RegisterTest`.
 
