@@ -2,23 +2,26 @@
 Generated documentation is created by using a “documentation block” within the Qvc subroutine or function. A documentation block begins with “/**”  (note two asterisks) and ends with “*/”.
 
 A documentation block immediately follows the script SUB statement and looks like this:  
-'SUB Qvc.EmptyQvd( …)
-/**
-@version $Id: Qvc_EmptyQvd.qvs
-Text description
-@tags
-*/`  
-The $Id$ will be expanded by SVN on first commit and should not be modified thereafter.
-“Text Description” is the value that will be populated in the “Description” field of the generated documentation. Description may span multiple lines. Any line in the documentation block that is not a tag will be included in the description.
-@tags are specific tags as follows. Tags should be completely contained on a single script line. There is currently no provision for a tag to span script lines.
-@syntax example
-A syntax example to invoke the member. Optional parameters should be enclosed in square brackets.
- 	@syntax CALL Qvc.GetFieldValues('vStats', 'LastUpdate', ['Transactions.qvd']);
 
-@param number description
-Number is the ordinal parameter number starting with 1. 
-Description explains the parameter. The type of the parameter should be given as the first word.
-@param 1 String. Variable stem name in which to return values
+`SUB Qvc.EmptyQvd( ...)  
+/**  
+@version $Id: Qvc_EmptyQvd.qvs  
+Text description  
+@tags  
+*/`
+ 
+“Text Description” is the value that will be populated in the “Description” field of the generated documentation. Description may span multiple lines. Any line in the documentation block that is not a tag will be included in the description.
+
+@tags are specific tags as follows. Tags should be completely contained on a single script line. There is currently no provision for a tag to span script lines.
+
+* @syntax example  
+  A syntax example to invoke the member. Optional parameters should be enclosed in square brackets.  
+  `@syntax CALL Qvc.GetFieldValues('vStats', 'LastUpdate', ['Transactions.qvd']);`  
+
+* @param number description  
+  Number is the ordinal parameter number starting with 1.   
+  Description explains the parameter. The type of the parameter should be given as the first word.  
+  `@param 1 String. Variable stem name in which to return values`  
 
 @var variableName direction description
 variableName is the name of the variable.
