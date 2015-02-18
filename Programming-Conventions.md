@@ -6,14 +6,14 @@ The QVC source code is divided into components to help make it easier to underst
 ## Naming conventions
 All names (except for local variables) should use capitalized full spellings with no spaces and no abbreviations. 
 * Examples:  
-  _BaseData_  
-  _PrimaryKey_  
+    _BaseData_  
+    _PrimaryKey_  
 
 Acronyms may be used but only the first letter should be capitalized. 
 * Examples:  
-  _Qvd_  
-  _Html_  
-  _QvdFilename_  
+    _Qvd_  
+    _Html_  
+    _QvdFilename_  
 
 All externally visible API components; subroutines, functions, variables – will begin with the namespace prefix “Qvc.”
 * Subroutines:  
