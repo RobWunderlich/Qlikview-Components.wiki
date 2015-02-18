@@ -4,3 +4,4 @@ QVC is a collection of reusable script components for use by QlikView Developers
 [Design Objectives](https://github.com/RobWunderlich/Qlikview-Components/wiki/Design-Objectives)  
 [Programming Conventions](https://github.com/RobWunderlich/Qlikview-Components/wiki/Programming-Conventions)  
 [Documentation Conventions](https://github.com/RobWunderlich/Qlikview-Components/wiki/Documentation-Conventions)  
+[Testing](https://github.com/RobWunderlich/Qlikview-Components/wiki/Testing)  
