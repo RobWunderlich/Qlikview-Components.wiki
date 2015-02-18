@@ -39,10 +39,15 @@ Private global variables are used to communicate between routines or to maintain
 Global variables must be deleted (nullified) in Qvc.Cleanup. Only variables definitely useful to the UI should persist.
 
 #### Local Variables
-Parameter variables automatically have local scope and will not exist outside the SUB. Therefore there is no need to worry about name collisions. It is recommended that parameter variables be named with a leading “_” to clearly note that they are local variables.  For example:
-_tableName
-Local variables created in a SUB should be named with a leading “_qvctemp.”For example:
-	_qvctemp.nextValue
-Local variables must be deleted (nullified) at the end of the sub using a SET. For example:
-SET _qvctemp.nextValue =;
-(TODO is this good enough or should we introduce a reserved _qvclocal.* to not collide with user names?)
+Parameter variables automatically have local scope and will not exist outside the SUB. Therefore there is no need to worry about name collisions. It is recommended that parameter variables be named with a leading “_” to clearly note that they are local variables.  
+* Examples:  
+`_tableName`
+
+Local variables created in a SUB should be named with a leading “_qvctemp.”
+* Examples:  
+`_qvctemp.nextValue`  
+
+Local variables must be deleted (nullified) at the end of the sub using a SET. 
+* Examples:  
+`SET _qvctemp.nextValue =;`  
+It is currently under discussion as to whether this is good enough or whether a reserved `_qvclocal.*` should be introduced to prevent collision with user names.
