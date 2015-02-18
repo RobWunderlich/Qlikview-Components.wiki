@@ -4,23 +4,27 @@
 The QVC source code is divided into components to help make it easier to understand and maintain. The component files are named: Qvc_Component.qvs
   
 ## Naming conventions
-All names (except for local variables) should use capitalized full spellings with no spaces and no abbreviations. Examples:
-  BaseData
-  PrimaryKey
+All names (except for local variables) should use capitalized full spellings with no spaces and no abbreviations. 
+* Examples:  
+  _BaseData_  
+  _PrimaryKey_  
 
-Acronyms may be used but only the first letter should be capitalized. Examples:
-  Qvd
-  Html
-  QvdFilename
+Acronyms may be used but only the first letter should be capitalized. 
+* Examples:  
+  _Qvd_  
+  _Html_  
+  _QvdFilename_  
 
 All externally visible API components; subroutines, functions, variables – will begin with the namespace prefix “Qvc.”
+* Subroutines:  
+  _Qvc.function_      
+* Examples:  
+  _Qvc.Log_
+  _Qvc.FileExists_  
 
-•	Subroutines:     Qvc.function      Examples:
-Qvc.Log
-Qvc.FileExists
 Any member preceded by “_” is private to Qvc. It should not be referenced by user script.
 
-Variable Names
+### Variable Names
 Global Variables
 Configuration and inter-subroutine communication is done using global variables. Variables should be named 
 	Qvc.component.v.name
