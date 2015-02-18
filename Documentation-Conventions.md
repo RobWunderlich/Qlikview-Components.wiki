@@ -1,5 +1,5 @@
 # Documentation Conventions
-Generated documentation is created by using a “documentation block” within the Qvc subroutine or function. A documentation block begins with “/***”  (note two asterisks) and ends with “**/”.
+Generated documentation is created by using a “documentation block” within the Qvc subroutine or function. A documentation block begins with “/\*\*”  (note two asterisks) and ends with “\*/”.
 
 A documentation block immediately follows the script SUB statement and looks like this:  
 
@@ -30,10 +30,10 @@ A documentation block immediately follows the script SUB statement and looks lik
   `@var Qvc.Calendar.v.CreateSetVariables in -1/0 (true/false) Should Calendar Set Analysis variables be created? Default is true.`  
 
 Because Qvc ‘Functions” (QV variables with parameters) do not have a script statement delineating begin and end, the function tags are necessary to substitute for the SUB / END SUB script statements.  
-`@Function functionName  
-@EndFunction`  
+    @Function functionName  
+    @EndFunction  
 
-The @Function tag should appear after “/***” and the @EndFunction must be contained in its own “/**” block. For example:
+The @Function tag should appear after “/\*\*” and the @EndFunction must be contained in its own “/\*” block. For example:
 
     /**  
     @Function Qvc.FileExists  
