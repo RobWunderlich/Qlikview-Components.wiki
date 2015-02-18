@@ -23,24 +23,24 @@ Text description
   Description explains the parameter. The type of the parameter should be given as the first word.  
   `@param 1 String. Variable stem name in which to return values`  
 
-@var variableName direction description
-variableName is the name of the variable.
-direction – is this an input (in) or an output (out) variable of this member?
-description explains the  variable meaning and its default value.  Allowable values should be enumerated.
-@var Qvc.Calendar.v.CreateSetVariables in -1/0 (true/false) Should Calendar Set Analysis variables be created? Default is true.
+* @var variableName direction description  
+  variableName is the name of the variable.  
+  direction is this an input (in) or an output (out) variable of this member?  
+  description explains the  variable meaning and its default value.  Allowable values should be enumerated.  
+  `@var Qvc.Calendar.v.CreateSetVariables in -1/0 (true/false) Should Calendar Set Analysis variables be created? Default is true.`  
 
-Because Qvc ‘Functions” (QV variables with parameters) do not have a script statement delineating begin and end, the function tags are necessary to substitute for the SUB / END SUB script statements.
-@Function functionName
-@EndFunction
-The @Function tag should appear after “/**” and the @EndFunction must be contained in its own “/*” block.
-For example:
-/** 
-@Function Qvc.FileExists
-Returns true if a file exists. This function may only be used in script.
-@syntax LET vExists = $(Qvc.FileExists('dir\filename.ext'));
-@param 1 The relative or absolute file path as string.
-*/
-The function code…
-/*
-@EndFunction
-*/
+Because Qvc ‘Functions” (QV variables with parameters) do not have a script statement delineating begin and end, the function tags are necessary to substitute for the SUB / END SUB script statements.  
+`@Function functionName  
+@EndFunction`  
+
+The @Function tag should appear after “/**” and the @EndFunction must be contained in its own “/*” block. For example:  
+`/**  
+@Function Qvc.FileExists  
+Returns true if a file exists. This function may only be used in script.  
+@syntax LET vExists = $(Qvc.FileExists('dir\filename.ext'));  
+@param 1 The relative or absolute file path as string.  
+*/  
+The function code…  
+/*  
+@EndFunction  
+*/`  
