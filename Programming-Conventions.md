@@ -51,3 +51,6 @@ Local variables must be deleted (nullified) at the end of the sub using a SET.
 * Examples:  
 `SET _qvctemp.nextValue =;`  
 It is currently under discussion as to whether this is good enough or whether a reserved `_qvclocal.*` should be introduced to prevent collision with user names.
+
+### Return Values
+True/False values should be set as -1/0, not True()/False(). 
