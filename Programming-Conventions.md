@@ -52,5 +52,12 @@ Local variables must be deleted (nullified) at the end of the sub using a SET.
 `SET _qvctemp.nextValue =;`  
 It is currently under discussion as to whether this is good enough or whether a reserved `_qvclocal.*` should be introduced to prevent collision with user names.
 
-### Return Values
+### Table and Field Names
+All temporary tables and fields should be prefixed with the leading “_qvctemp.”
+* Examples
+    _qvctemp.TableName: 
+    LOAD _qvctemp.FieldName FROM ....
+In case the user has called `QUALIFY *;` in the script prior to making the subroutine call, `UNQUALIFY "_qvctemp.*";` should be called before loading any temporary tables.  
+
+## Return Values
 True/False values should be set as -1/0, not True()/False(). 
