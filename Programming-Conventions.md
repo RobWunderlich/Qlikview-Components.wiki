@@ -55,10 +55,8 @@ It is currently under discussion as to whether this is good enough or whether a 
 ### Table and Field Names
 All temporary tables and fields should be prefixed with the leading “_qvctemp.”
 * Examples:  
-
-    _qvctemp.TableName:  
-    LOAD _qvctemp.FieldName FROM ....  
-
+`_qvctemp.TableName:`  
+`LOAD FieldName AS _qvctemp.FieldName FROM ....`  
 In case the user has called `QUALIFY *;` in the script prior to making the subroutine call, `UNQUALIFY "_qvctemp.*";` should be called before loading any temporary tables.  
 
 ## Return Values
