@@ -7,9 +7,9 @@ Qlikview Components (Qvc) is a library of script subroutines and functions. The 
 We hope to bring the QVC documentation to the wiki soon. Watch this space!
 
 ## Change Log
-The change log details what changes, bug fixes and new functionality is made available in each new release.
+The change log details what changes, bug fixes and new functionality is made available in each new release.  
 [Change Log](https://github.com/RobWunderlich/Qlikview-Components/wiki/Change-Log)
 
 ## Developer Documentation
-The QVC developer documentation details the standards and conventions used in the development of QVC. 
+The QVC developer documentation details the standards and conventions used in the development of QVC.   
 [Developer Documentation](https://github.com/RobWunderlich/Qlikview-Components/wiki/Developer-Documentation)
