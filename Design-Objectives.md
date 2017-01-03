@@ -1,9 +1,9 @@
 # Design Objectives
 The design objectives for Qvc are:
-1 Provide a consistent, stable and documented API.
-2 Should be able to allow contribution by multiple distributed developers.
-3 Must be able to grow, that is add new components, without losing clarity and quality.
-4 Allow for continuous improvement and exploitation of new QV features.
+- Provide a consistent, stable and documented API.
+- Should be able to allow contribution by multiple distributed developers.
+- Must be able to grow, that is add new components, without losing clarity and quality.
+- Allow for continuous improvement and exploitation of new QV features.
 QVC is not meant to cover all scripting tasks and scenarios. QVC is targeted at the “middle range” of scripting tasks. 
 
 ![Design Target](https://raw.githubusercontent.com/wiki/RobWunderlich/Qlikview-Components/images/design-target.png)
